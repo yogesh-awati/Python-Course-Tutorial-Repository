@@ -13,3 +13,6 @@ print(mark.pop("a"))
 print(mark)
 print(mark.pop("b", "not found"))
 print(mark)
+
+s={}
+print(type(s))
