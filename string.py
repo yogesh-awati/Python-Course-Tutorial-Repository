@@ -1,0 +1,15 @@
+name ="John"
+name1=name[0:1]
+name2=len(name)
+print(name1)
+print(name2)
+print(name.endswith("n"))
+print(name.startswith("J"))
+print(name.isalnum())
+print(name.isalpha())
+print(name.islower())
+print(name.isupper())
+print(name.lower())
+print(name.upper())
+print(name.capitalize())
+print(name.title)
