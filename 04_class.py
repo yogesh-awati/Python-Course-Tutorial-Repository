@@ -38,9 +38,15 @@ class Calculator:
              print(self.n*self.n*self.n)
 
     def square_root(self):
-             print(int(self.n**1/2))               
+             print(int(self.n**1/2)) 
+
+    @staticmethod
+    def aa()   :
+          print("hello")                        
 
 a = Calculator(4)
 a.square()
 a.cube()
 a.square_root()
+a.aa()
+
