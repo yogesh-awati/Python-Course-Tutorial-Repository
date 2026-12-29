@@ -15,3 +15,4 @@ class emp:
 a=emp()
 a.info()
 a.man()
+emp.man()

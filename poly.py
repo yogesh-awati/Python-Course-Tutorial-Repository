@@ -3,8 +3,10 @@
 
 
 class car:
+    count=0
     def __init__(self,brand):
         self.brand=brand
+        car.count+=1
 
     def show(self):
         return(f"tha name is { self.brand}")
@@ -15,7 +17,9 @@ class car:
     
 class electric(car):
     def __init__(self,brand):
-        self.brand=brand
+        super().__init__(brand)
+       
+    
 
     def fuel_type(self):
             return f"charge"   
@@ -30,3 +34,5 @@ print(b.show())
 
 
 print(b.fuel_type())
+
+print(car.count)

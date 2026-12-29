@@ -9,6 +9,7 @@ class car:
     def get_full(self):
         return(f"the the brand name is {self.__brand} !!!!")
 
+    @ set_b.setter
     def set_b(self,new_brand):
         self.__brand=new_brand
         return(print(f"the new brand value is {new_brand}!!!!"))
